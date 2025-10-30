@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <table border="1px" align="center" width="50%">
+        <tr>
+            <td> DATE </td> 
+            <td> DOLLOR AMOUNT </td>
+            <td> INDIAN RUPEE </td>
+        </tr>
+        <script>
+            let dollor=[10,20,30,40,50,60,70,80,90,100]
+            for(i=0;i<dollor.length;i++){
+                let inr=dollor[i]*88.59
+                document.write("<tr><td>"+new Date().toLocaleDateString()+"</td><td>"+dollor[i]+"</td><td>"+inr.toFixed(2)+"</td></tr>")
+            }
+        </script>
+    </table>
+</body>
+</html>

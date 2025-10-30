@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1> Javascript </h1>
+    <table border="1px" align="center">
+        <tr>
+            <td id="t"> </td>
+            <td id="d"> </td>
+        </tr>
+    </table>
+    <script>
+        let obj=new Date()
+        let time=obj.toLocaleTimeString()
+        let date=obj.toLocaleDateString()
+
+        document.getElementById("t").innerHTML=time
+        document.getElementById("d").innerHTML=date
+        </script>
+</body>
+</html>
